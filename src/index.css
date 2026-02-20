@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+body.light {
+    background: #ffffff;
+    color: #000000;
+}
+
+body.dark {
+    background: #0f0f0f;
+    color: #ffffff;
+}
+
+@layer base {
+
+    input[type="number"]::-webkit-inner-spin-button,
+    input[type="number"]::-webkit-outer-spin-button {
+        -webkit-appearance: none;
+        margin: 0;
+    }
+
+    input[type="number"] {
+        -moz-appearance: textfield;
+    }
+}
+
+@layer utilities {
+    .scrollbar {
+        -ms-overflow-style: none;
+        /* IE/Edge */
+        scrollbar-width: thin;
+            scrollbar-color: #cbd5e1 transparent;
+    }
+}
