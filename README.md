@@ -7,8 +7,7 @@ It allows users to convert currencies seamlessly with a clean, user-friendly int
 
 ## 🚀 Live Demo
 
-🔗 https://currensync.vercel.app  
-*(Replace with your actual deployed link)*
+🔗 https://curren-sync-yuvitech.vercel.app
 
 ---
 
