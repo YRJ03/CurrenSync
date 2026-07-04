@@ -45,9 +45,8 @@ function App() {
       try {
         const newStr = countryFirst.slice(0, -1);
         const result = await fetchCountryFlag(newStr);
-        if (result.data?.length > 0) {
-          setFirstCountryFlag(result.data[0].flags.png);
-        }
+        const imageUrl = URL.createObjectURL(result.data);
+        setFirstCountryFlag(imageUrl);
       } catch (err) {
         console.error("Flag API error:", err);
       }
@@ -60,9 +59,8 @@ function App() {
       try {
         const newStr = countrySecond.slice(0, -1);
         const result = await fetchCountryFlag(newStr);
-        if (result.data?.length > 0) {
-          setSecondCountryFlag(result.data[0].flags.png);
-        }
+        const imageUrl = URL.createObjectURL(result.data);
+        setSecondCountryFlag(imageUrl);
       } catch (err) {
         console.error("Flag API error:", err);
       }

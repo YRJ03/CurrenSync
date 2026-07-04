@@ -4,8 +4,11 @@ export const fetchCurrency = (country) => {
   return axios.get(`https://api.exchangerate-api.com/v4/latest/${country.toUpperCase()}`);
 };
 
-export const fetchCountryFlag = async (currencyCode) => {
+export const fetchCountryFlag = async (countryCode) => {
   return await axios.get(
-    `https://restcountries.com/v3.1/alpha/${currencyCode}`
+    `https://flagcdn.com/48x36/${countryCode.toLowerCase()}.png`,
+    {
+      responseType: "blob",
+    }
   );
 };
